@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AkademikPro — Pendampingan Akademik Premium</title>
+    <meta
+      name="description"
+      content="Pendampingan skripsi, seminar, analisis data, dan artikel ilmiah profesional. Revisi hingga ACC, privasi terjaga."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <div class="floating-bg blob blob-1"></div>
+    <div class="floating-bg blob blob-2"></div>
+    <div class="floating-bg blob blob-3"></div>
+
+    <a
+      class="floating-wa"
+      href="https://wa.me/6282251453080"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Chat WhatsApp"
+    >
+      <i class="fa-brands fa-whatsapp"></i>
+      <span class="wa-tooltip">Chat Sekarang</span>
+    </a>
+
+    <header class="topbar" id="topbar">
+      <div class="container nav-wrap">
+        <a href="#" class="brand">Akademik<span>Pro</span></a>
+
+        <button
+          class="hamburger"
+          id="hamburger"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+          aria-controls="mainNav"
+        >
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav class="nav" id="mainNav" aria-label="Navigasi utama">
+          <ul>
+            <li><a href="#pricing" class="nav-link">Paket</a></li>
+            <li><a href="#service" class="nav-link">Layanan</a></li>
+            <li><a href="#testimonial" class="nav-link">Testimoni</a></li>
+            <li><a href="#faq" class="nav-link">FAQ</a></li>
+            <li><a href="#contact" class="nav-link nav-cta">Konsultasi</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container hero-grid glass reveal">
+        <div class="hero-content">
+          <p class="eyebrow">
+            <i class="fa-solid fa-medal"></i> Pendampingan Akademik Premium
+          </p>
+          <h1>Solusi elegan untuk <em>skripsi</em>, seminar, dan analisis data</h1>
+          <p class="hero-text">
+            Pendampingan Bab 1–5, seminar proposal & hasil, analisis data
+            SPSS/Excel, artikel ilmiah, dan penyelesaian studi sampai selesai.
+          </p>
+          <div class="hero-actions">
+            <a href="#pricing" class="btn btn-primary">
+              <i class="fa-solid fa-list-ul"></i> Lihat Paket
+            </a>
+            <a
+              href="https://wa.me/6282251453080?text=Halo%20saya%20mau%20konsultasi%20pendampingan%20akademik"
+              class="btn btn-secondary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fa-brands fa-whatsapp"></i> Konsultasi Gratis
+            </a>
+          </div>
+          <div class="hero-points">
+            <span><i class="fa-solid fa-circle-check"></i> Revisi hingga ACC</span>
+            <span><i class="fa-solid fa-circle-check"></i> Privasi dijamin aman</span>
+            <span><i class="fa-solid fa-circle-check"></i> Respon cepat 24 jam</span>
+          </div>
+        </div>
+
+        <div class="hero-card glass">
+          <div class="hero-card-top">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <span>Dashboard Layanan</span>
+          </div>
+          <h3>Siap bantu dari awal sampai selesai</h3>
+          <ul>
+            <li><i class="fa-solid fa-check"></i> Paket Bab 1–3</li>
+            <li><i class="fa-solid fa-check"></i> Seminar Proposal</li>
+            <li><i class="fa-solid fa-check"></i> Seminar Hasil</li>
+            <li><i class="fa-solid fa-check"></i> Sidang & Revisi Akhir</li>
+            <li><i class="fa-solid fa-check"></i> Analisis Data & Artikel</li>
+          </ul>
+          <div class="hero-stat">
+            <strong>8+</strong>
+            <span>pilihan paket tersedia</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="container stats-bar reveal">
+        <div class="stat-item glass">
+          <strong>100+</strong>
+          <span>Klien Dilayani</span>
+        </div>
+        <div class="stat-item glass">
+          <strong>98%</strong>
+          <span>Tingkat Kepuasan</span>
+        </div>
+        <div class="stat-item glass">
+          <strong>24 Jam</strong>
+          <span>Respon Cepat</span>
+        </div>
+        <div class="stat-item glass">
+          <strong>100%</strong>
+          <span>Privasi Terjaga</span>
+        </div>
+      </div>
+    </section>
+
+    <main>
+      <section id="pricing" class="pricing-section">
+        <div class="container">
+          <p class="section-eyebrow">Harga Transparan</p>
+          <h2 class="section-title">Paket Pendampingan Akademik</h2>
+          <p class="section-subtitle">
+            Pilih paket yang paling sesuai dengan kebutuhan Anda.
+          </p>
+
+          <div class="pricing-grid">
+            <div class="pricing-card glass reveal">
+              <div class="card-icon"><i class="fa-solid fa-book-open"></i></div>
+              <h3>Paket 1</h3>
+              <h4>Bab 1</h4>
+              <div class="price">Mulai Rp200.000</div>
+              <ul>
+                <li>Pendampingan Bab 1</li>
+                <li>Revisi hingga ACC</li>
+              </ul>
+              <a
+                href="https://wa.me/6282251453080?text=Halo%2C%20saya%20tertarik%20dengan%20Paket%201%20(Bab%201)"
+                class="btn btn-card"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Pilih Paket
+              </a>
+            </div>
+
+            <div class="pricing-card glass reveal">
+              <div class="card-icon"><i class="fa-solid fa-book"></i></div>
+              <h3>Paket 2</h3>
+              <h4>Bab 2</h4>
+              <div class="price">Mulai Rp300.000</div>
+              <ul>
+                <li>Pendampingan Bab 2</li>
+                <li>Revisi hingga ACC</li>
+              </ul>
+              <a
+                href="https://wa.me/6282251453080?text=Halo%2C%20saya%20tertarik%20dengan%20Paket%202%20(Bab%202)"
+                class="btn btn-card"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Pilih Paket
+              </a>
+            </div>
+
+            <div class="pricing-card glass reveal">
+              <div class="card-icon"><i class="fa-solid fa-file-lines"></i></div>
+              <h3>Paket 3</h3>
+              <h4>Bab 3</h4>
+              <div class="price">Mulai Rp250.000</div>
+              <ul>
+                <li>Pendampingan Bab 3</li>
+                <li>Revisi hingga ACC</li>
+              </ul>
+              <a
+                href="https://wa.me/6282251453080?text=Halo%2C%20saya%20tertarik%20dengan%20Paket%203%20(Bab%203)"
+                class="btn btn-card"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Pilih Paket
+              </a>
+            </div>
+
+            <div class="pricing-card glass reveal">
+              <div class="card-icon"><i class="fa-solid fa-layer-group"></i></div>
+              <h3>Paket 4</h3>
+              <h4>Bab 1–3</h4>
+              <div class="price">Mulai Rp600.000</div>
+              <ul>
+                <li>Pendampingan Bab 1</li>
+                <li>Pendampingan Bab 2</li>
+                <li>Pendampingan Bab 3</li>
+                <li>Revisi hingga ACC</li>
+              </ul>
+              <a
+                href="https://wa.me/6282251453080?text=Halo%2C%20saya%20tertarik%20dengan%20Paket%204%20(Bab%201-3)"
+                class="btn btn-card"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Pilih Paket
+              </a>
+            </div>
+
+            <div class="pricing-card glass featured reveal">
+              <span class="badge badge-hot">🔥 TERLARIS</span>
+              <div class="card-icon"><i class="fa-solid fa-star"></i></div>
+              <h3>Paket 5</h3>
+              <h4>Bab 1 – Seminar Proposal</h4>
+              <div class="price">Mulai Rp700.000</div>
+              <ul>
+                <li>Pendampingan Bab 1–3</li>
+                <li>Persiapan Seminar Proposal</li>
+                <li>PPT Seminar Proposal</li>
+                <li>Revisi hingga ACC</li>
+              </ul>
+              <a
+                href="https://wa.me/6282251453080?text=Halo%2C%20saya%20tertarik%20dengan%20Paket%205%20(Seminar%20Proposal)"
+                class="btn btn-primary btn-card"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Pilih Paket
+              </a>
+            </div>
+
+            <div class="pricing-card glass reveal">
+              <div class="card-icon"><i class="fa-solid fa-chart-column"></i></div>
+              <h3>Paket 6</h3>
+              <h4>Bab 4 & Bab 5</h4>
+              <div class="price">Mulai Rp600.000</div>
+              <ul>
+                <li>Pendampingan Bab 4</li>
+                <li>Pendampingan Bab 5</li>
+                <li>Revisi hingga ACC</li>
+              </ul>
+              <a
+                href="https://wa.me/6282251453080?text=Halo%2C%20saya%20tertarik%20dengan%20Paket%206%20(Bab%204-5)"
+                class="btn btn-card"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Pilih Paket
+              </a>
+            </div>
+
+            <div class="pricing-card glass favorite reveal">
+              <span class="badge badge-fav">⭐ FAVORIT</span>
+              <div class="card-icon"><i class="fa-solid fa-award"></i></div>
+              <h3>Paket 7</h3>
+              <h4>Bab 1 – Seminar Hasil</h4>
+              <div class="price">Mulai Rp1.200.000</div>
+              <ul>
+                <li>Pendampingan Bab 1–5</li>
+                <li>Seminar Proposal</li>
+                <li>Seminar Hasil</li>
+                <li>PPT Seminar Proposal</li>
+                <li>PPT Seminar Hasil</li>
+                <li>Revisi hingga ACC</li>
+              </ul>
+              <a
+                href="https://wa.me/6282251453080?text=Halo%2C%20saya%20tertarik%20dengan%20Paket%207%20(Seminar%20Hasil)"
+                class="btn btn-card"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Pilih Paket
+              </a>
+            </div>
+
+            <div class="pricing-card glass premium reveal">
+              <span class="badge badge-premium">👑 PREMIUM</span>
+              <div class="card-icon"><i class="fa-solid fa-crown"></i></div>
+              <h3>Paket 8</h3>
+              <h4>Hingga Penyelesaian Studi</h4>
+              <div class="price">Mulai Rp1.500.000</div>
+              <ul>
+                <li>Pendampingan Bab 1–5</li>
+                <li>Seminar Proposal</li>
+                <li>Seminar Hasil</li>
+                <li>Persiapan Sidang</li>
+                <li>PPT Seminar & Sidang</li>
+                <li>Cek Turnitin</li>
+                <li>Revisi hingga ACC</li>
+              </ul>
+              <a
+                href="https://wa.me/6282251453080?text=Halo%2C%20saya%20tertarik%20dengan%20Paket%208%20(Premium)"
+                class="btn btn-primary btn-card"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Pilih Paket
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="service" class="service-box">
+        <div class="container">
+          <p class="section-eyebrow">Layanan Tambahan</p>
+          <h2 class="section-title">Analisis Data & Artikel Ilmiah</h2>
+
+          <div class="service-grid">
+            <div class="info-card glass reveal">
+              <div class="card-icon small">
+                <i class="fa-solid fa-database"></i>
+              </div>
+              <h3>Analisis Data</h3>
+              <p class="service-tag">
+                <i class="fa-solid fa-laptop-code"></i> SPSS & Microsoft Excel
+              </p>
+              <p>
+                Meliputi uji normalitas, homogenitas, uji-t, ANOVA, regresi,
+                korelasi, dan interpretasi lengkap beserta laporan hasil.
+              </p>
+              <p class="price-note">
+                Biaya menyesuaikan jumlah data, tingkat kesulitan, dan kebutuhan
+                penelitian.
+              </p>
+              <a
+                href="https://wa.me/6282251453080?text=Halo%2C%20saya%20butuh%20bantuan%20Analisis%20Data"
+                class="btn btn-card"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Konsultasi Harga
+              </a>
+            </div>
+
+            <div class="info-card glass reveal">
+              <div class="card-icon small">
+                <i class="fa-solid fa-file-pen"></i>
+              </div>
+              <h3>Artikel Ilmiah</h3>
+              <p class="service-tag">
+                <i class="fa-solid fa-newspaper"></i> Konversi ke Jurnal
+              </p>
+              <p>
+                Konversi laporan atau skripsi menjadi artikel ilmiah siap submit
+                ke jurnal nasional maupun internasional sesuai template jurnal
+                target.
+              </p>
+              <div class="price">Mulai Rp100.000</div>
+              <a
+                href="https://wa.me/6282251453080?text=Halo%2C%20saya%20butuh%20bantuan%20Artikel%20Ilmiah"
+                class="btn btn-card"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Pesan Sekarang
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="process-section">
+        <div class="container">
+          <p class="section-eyebrow">Cara Kerja</p>
+          <h2 class="section-title">Proses Mudah & Transparan</h2>
+          <div class="process-steps">
+            <div class="step reveal">
+              <div class="step-num">01</div>
+              <div class="step-icon"><i class="fa-brands fa-whatsapp"></i></div>
+              <h4>Konsultasi</h4>
+              <p>Hubungi via WhatsApp, ceritakan kebutuhan Anda secara detail.</p>
+            </div>
+            <div class="step-arrow">→</div>
+            <div class="step reveal">
+              <div class="step-num">02</div>
+              <div class="step-icon"><i class="fa-solid fa-handshake"></i></div>
+              <h4>Kesepakatan</h4>
+              <p>Diskusi paket, jadwal, dan biaya. Pembayaran DP setelah deal.</p>
+            </div>
+            <div class="step-arrow">→</div>
+            <div class="step reveal">
+              <div class="step-num">03</div>
+              <div class="step-icon"><i class="fa-solid fa-pen-to-square"></i></div>
+              <h4>Pengerjaan</h4>
+              <p>Proses pendampingan dengan update berkala dan komunikasi aktif.</p>
+            </div>
+            <div class="step-arrow">→</div>
+            <div class="step reveal">
+              <div class="step-num">04</div>
+              <div class="step-icon"><i class="fa-solid fa-circle-check"></i></div>
+              <h4>ACC & Selesai</h4>
+              <p>Revisi hingga ACC dosen. Lunas setelah pekerjaan selesai.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="testimonial" class="testimonial-section">
+        <div class="container">
+          <p class="section-eyebrow">Testimoni</p>
+          <h2 class="section-title">Apa Kata Klien Kami?</h2>
+
+          <div class="testimonial-grid">
+            <div class="testimonial-card glass reveal">
+              <div class="stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i>
+              </div>
+              <p>
+                "Sangat membantu sekali! Bab 1–3 selesai dalam waktu cepat dan
+                langsung ACC dosen. Komunikasinya juga responsif."
+              </p>
+              <div class="testimonial-author">
+                <div class="avatar">A</div>
+                <div>
+                  <strong>Andi S.</strong>
+                  <span>Mahasiswa S1, Palembang</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card glass reveal">
+              <div class="stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i>
+              </div>
+              <p>
+                "Analisis data SPSS saya dikerjakan dengan sangat rapi dan ada
+                penjelasan lengkapnya. Dosen saya pun puas dengan hasilnya!"
+              </p>
+              <div class="testimonial-author">
+                <div class="avatar">R</div>
+                <div>
+                  <strong>Rina M.</strong>
+                  <span>Mahasiswa S1, Sumsel</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card glass reveal">
+              <div class="stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i>
+              </div>
+              <p>
+                "Paket Premium sangat worth it. Dari Bab 1 sampai sidang, semua
+                didampingi dengan sabar. Sekarang sudah wisuda!"
+              </p>
+              <div class="testimonial-author">
+                <div class="avatar">D</div>
+                <div>
+                  <strong>Dian P.</strong>
+                  <span>Alumni S1, Wisuda 2024</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="faq-section">
+        <div class="container">
+          <p class="section-eyebrow">Pertanyaan Umum</p>
+          <h2 class="section-title">FAQ</h2>
+
+          <div class="faq-list">
+            <div class="faq-item glass reveal">
+              <button
+                class="faq-question"
+                aria-expanded="false"
+                aria-controls="faq1"
+                id="q1"
+              >
+                <span>Apakah tersedia revisi?</span>
+                <i class="fa-solid fa-chevron-down faq-icon"></i>
+              </button>
+              <div class="faq-answer" id="faq1" hidden>
+                <p>
+                  Ya, revisi diberikan hingga ACC sesuai paket yang dipilih,
+                  tanpa batasan jumlah revisi.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item glass reveal">
+              <button
+                class="faq-question"
+                aria-expanded="false"
+                aria-controls="faq2"
+                id="q2"
+              >
+                <span>Apakah tersedia pengecekan Turnitin?</span>
+                <i class="fa-solid fa-chevron-down faq-icon"></i>
+              </button>
+              <div class="faq-answer" id="faq2" hidden>
+                <p>
+                  Cek Turnitin tersedia pada Paket 8 (Premium). Untuk paket lain
+                  bisa ditambahkan sebagai layanan tambahan.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item glass reveal">
+              <button
+                class="faq-question"
+                aria-expanded="false"
+                aria-controls="faq3"
+                id="q3"
+              >
+                <span>Bagaimana harga analisis data ditentukan?</span>
+                <i class="fa-solid fa-chevron-down faq-icon"></i>
+              </button>
+              <div class="faq-answer" id="faq3" hidden>
+                <p>
+                  Harga analisis data menyesuaikan jumlah variabel, jumlah
+                  responden/sampel, jenis uji statistik, dan tingkat kesulitan.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item glass reveal">
+              <button
+                class="faq-question"
+                aria-expanded="false"
+                aria-controls="faq4"
+                id="q4"
+              >
+                <span>Apakah data dan dokumen klien aman?</span>
+                <i class="fa-solid fa-chevron-down faq-icon"></i>
+              </button>
+              <div class="faq-answer" id="faq4" hidden>
+                <p>
+                  Kerahasiaan adalah prioritas utama. Seluruh dokumen, data
+                  penelitian, dan identitas klien dijaga sepenuhnya.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item glass reveal">
+              <button
+                class="faq-question"
+                aria-expanded="false"
+                aria-controls="faq5"
+                id="q5"
+              >
+                <span>Berapa lama waktu pengerjaan?</span>
+                <i class="fa-solid fa-chevron-down faq-icon"></i>
+              </button>
+              <div class="faq-answer" id="faq5" hidden>
+                <p>
+                  Waktu pengerjaan bervariasi tergantung paket dan kompleksitas
+                  penelitian. Estimasi akan disepakati di awal.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item glass reveal">
+              <button
+                class="faq-question"
+                aria-expanded="false"
+                aria-controls="faq6"
+                id="q6"
+              >
+                <span>Bagaimana sistem pembayarannya?</span>
+                <i class="fa-solid fa-chevron-down faq-icon"></i>
+              </button>
+              <div class="faq-answer" id="faq6" hidden>
+                <p>
+                  Pembayaran dilakukan dengan sistem DP di awal dan pelunasan
+                  setelah pekerjaan selesai.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="contact-section">
+        <div class="container">
+          <p class="section-eyebrow">Mulai Sekarang</p>
+          <h2 class="section-title">Hubungi Saya</h2>
+
+          <div class="contact-grid">
+            <div class="contact-info glass reveal">
+              <h3>Siap membantu perjalanan akademik Anda</h3>
+              <p>
+                Konsultasi gratis terlebih dahulu. Ceritakan kebutuhan Anda dan
+                kami akan memberikan solusi terbaik.
+              </p>
+              <div class="contact-list">
+                <div><i class="fa-solid fa-circle-check"></i> Respon dalam 1 jam</div>
+                <div><i class="fa-solid fa-circle-check"></i> Konsultasi gratis</div>
+                <div><i class="fa-solid fa-circle-check"></i> Privasi 100% terjaga</div>
+                <div><i class="fa-solid fa-circle-check"></i> Revisi tanpa batas</div>
+              </div>
+              <a
+                href="https://wa.me/6282251453080"
+                class="btn btn-primary wa-btn"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="fa-brands fa-whatsapp"></i> WhatsApp Langsung
+              </a>
+            </div>
+
+            <form class="contact-form glass reveal" id="contactForm" novalidate>
+              <p class="form-note">
+                <i class="fa-solid fa-circle-info"></i> Isi data di bawah ini.
+                Kolom bertanda <span class="req">*</span> wajib diisi.
+              </p>
+
+              <div class="form-group">
+                <label for="name">Nama Lengkap <span class="req">*</span></label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Nama Anda"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Nomor WhatsApp <span class="req">*</span></label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  placeholder="08xxxxxxxxxx"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="serviceSelect">
+                  Layanan yang Dibutuhkan <span class="req">*</span>
+                </label>
+                <select id="serviceSelect" name="service" required>
+                  <option value="">— Pilih layanan —</option>
+                  <optgroup label="Paket Skripsi">
+                    <option value="Paket Bab 1">Paket 1 — Bab 1 (Rp200.000)</option>
+                    <option value="Paket Bab 2">Paket 2 — Bab 2 (Rp300.000)</option>
+                    <option value="Paket Bab 3">Paket 3 — Bab 3 (Rp250.000)</option>
+                    <option value="Paket Bab 1-3">Paket 4 — Bab 1–3 (Rp600.000)</option>
+                    <option value="Paket Seminar Proposal">
+                      Paket 5 — Seminar Proposal (Rp700.000)
+                    </option>
+                    <option value="Paket Bab 4-5">
+                      Paket 6 — Bab 4 & 5 (Rp600.000)
+                    </option>
+                    <option value="Paket Seminar Hasil">
+                      Paket 7 — Seminar Hasil (Rp1.200.000)
+                    </option>
+                    <option value="Paket Premium">
+                      Paket 8 — Premium / Penyelesaian Studi (Rp1.500.000)
+                    </option>
+                  </optgroup>
+                  <optgroup label="Layanan Lain">
+                    <option value="Analisis Data">Analisis Data (SPSS/Excel)</option>
+                    <option value="Artikel Ilmiah">Artikel Ilmiah</option>
+                  </optgroup>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message">
+                  Ceritakan Kebutuhan Anda <span class="req">*</span>
+                </label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  placeholder="Contoh: Saya mahasiswa semester 7, butuh bantuan Bab 1 tentang media pembelajaran..."
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                <i class="fa-brands fa-whatsapp"></i> Kirim via WhatsApp
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <a href="#" class="brand">Akademik<span>Pro</span></a>
+          <p>
+            Pendampingan akademik terpercaya untuk skripsi, seminar, dan analisis data.
+          </p>
+        </div>
+        <div class="footer-links">
+          <h5>Navigasi</h5>
+          <ul>
+            <li><a href="#pricing">Paket</a></li>
+            <li><a href="#service">Layanan</a></li>
+            <li><a href="#testimonial">Testimoni</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Kontak</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h5>Hubungi Kami</h5>
+          <a href="https://wa.me/6282251453080" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-whatsapp"></i> WhatsApp
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 AkademikPro. Seluruh hak dilindungi.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
